@@ -51,5 +51,6 @@ Examples tied to recent fidelity work:
 | `CoerceToNumber` / typer | Boolean in numeric arithmetic → `ASCompat.toNumber`, warning `Boolean +` / `Boolean arithmetic` |
 | `RewriteSwitch` | AS3 fall-through → duplicated case-body suffix in Haxe, warning `Switch case fall-through…` |
 | `CoerceToBool` | `void` used as condition → `{ call; false; }`, warning `void used as Bool…` |
+| `NumberToInt` / `RewriteCasts` / `CoerceToNumber` | Number → int through `ASCompat.floatToInt` (AS3 `int()`: NaN → 0, wraps modulo 2³²); `Std.int` is undefined there on native targets |
 
 The table is illustrative, not exhaustive — `Filters.hx` remains authoritative for order and membership.
