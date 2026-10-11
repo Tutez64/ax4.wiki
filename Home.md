@@ -4,19 +4,19 @@ This documentation is for users migrating ActionScript 3 projects to Haxe with `
 
 ## Start here
 
-1. Read [Quickstart](Quickstart.md)
-2. Prepare your `config.json` using [Config reference](Config.md)
-3. Compare with [Examples](Examples.md)
-4. If conversion fails, check [Troubleshooting](Troubleshooting.md)
-5. After a run, read the diagnostics summary — see [Diagnostics](Diagnostics.md)
+1. Read [Quickstart](Quickstart)
+2. Prepare your `config.json` using [Config reference](Config)
+3. Compare with [Examples](Examples)
+4. If conversion fails, check [Troubleshooting](Troubleshooting)
+5. After a run, read the diagnostics summary — see [Diagnostics](Diagnostics)
 
 ## Technical references
 
-- [Filters overview](Filters.md)
-- [Diagnostics catalogue](Diagnostics.md)
-- [Differences from ax3](ForkDifferences.md)
-- [Contributing](Contributing.md)
-- [GitHub wiki setup and sync](Wiki.md)
+- [Filters overview](Filters)
+- [Diagnostics catalogue](Diagnostics)
+- [Differences from ax3](ForkDifferences)
+- [Contributing](Contributing)
+- [GitHub wiki setup and sync](Wiki)
 
 ## Scope
 

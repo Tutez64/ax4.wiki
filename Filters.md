@@ -42,7 +42,7 @@ When debugging a behavior change:
 
 ## Warnings vs rewrites
 
-Many filters both **rewrite** and **report**. Warnings are aggregated at end of run; meanings and triage notes live in [Diagnostics](Diagnostics.md).
+Many filters both **rewrite** and **report**. Warnings are aggregated at end of run; meanings and triage notes live in [Diagnostics](Diagnostics).
 
 Examples tied to recent fidelity work:
 

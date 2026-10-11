@@ -130,7 +130,7 @@ Cause:
 What to do:
 
 1. Scroll to the end of the run: after `-- TOTAL`, a **diagnostics summary** lists each warning *kind* with a count.
-2. Use [Diagnostics](Diagnostics.md) for meaning and recommendations.
+2. Use [Diagnostics](Diagnostics) for meaning and recommendations.
 3. Grep the per-line stderr log only for kinds you care about (or for a specific `.as` file).
 
 ## Formatter step fails silently

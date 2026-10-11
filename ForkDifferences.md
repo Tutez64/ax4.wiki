@@ -11,7 +11,7 @@ It is a high-level overview based on recent development history (roughly the lat
 - Significant expansion of compatibility runtime (`compat/`) and tests (`compat-test/`).
 - Better handling of dynamic access, dictionary/object semantics, XML/E4X patterns, arrays/vectors, and coercions.
 - Stronger **AVM2 fidelity** on awkward-but-valid AS3 (Boolean in arithmetic, switch fall-through, `void` used as a condition) instead of aborting.
-- End-of-run **diagnostics summary** (counts by warning kind) plus a [Diagnostics](Diagnostics.md) catalogue.
+- End-of-run **diagnostics summary** (counts by warning kind) plus a [Diagnostics](Diagnostics) catalogue.
 - More practical project tooling/docs (new docs set, troubleshooting guidance, wiki sync workflow).
 
 ## Converter and filter improvements
@@ -69,14 +69,14 @@ Notable workflow/config changes include:
   - `dataout` fallback behavior and filtering with `dataext` / `datafiles`
 - added docs structure under `docs/` and one-way wiki sync
 - `skipXmlLiterals` to neutralize AS3 XML literals instead of failing the run
-- diagnostic aggregation at end of conversion (see [Diagnostics](Diagnostics.md))
+- diagnostic aggregation at end of conversion (see [Diagnostics](Diagnostics))
 
 ## Migration notes for ax3 users
 
 If you are coming from ax3:
 
-1. Read [Quickstart](Quickstart.md) and [Config reference](Config.md) first.
+1. Read [Quickstart](Quickstart) and [Config reference](Config) first.
 2. Ensure `compat/` is included in your target project.
 3. Re-check any custom assumptions around dynamic behavior, array/vector helpers, and XML/E4X conversions.
-4. If output still fails to compile, use [Troubleshooting](Troubleshooting.md) and reduce to a repro in `tests/src/`.
-5. After conversion, read the diagnostics summary and [Diagnostics](Diagnostics.md) before assuming warnings are converter bugs.
+4. If output still fails to compile, use [Troubleshooting](Troubleshooting) and reduce to a repro in `tests/src/`.
+5. After conversion, read the diagnostics summary and [Diagnostics](Diagnostics) before assuming warnings are converter bugs.

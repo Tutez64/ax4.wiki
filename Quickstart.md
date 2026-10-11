@@ -92,6 +92,6 @@ The converter will:
 
 ## Next
 
-- Use [Config reference](Config.md) for all options
-- Use [Examples](Examples.md) for practical templates
-- Use [Troubleshooting](Troubleshooting.md) for common failures
+- Use [Config reference](Config) for all options
+- Use [Examples](Examples) for practical templates
+- Use [Troubleshooting](Troubleshooting) for common failures
