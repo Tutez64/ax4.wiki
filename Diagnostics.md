@@ -6,7 +6,7 @@ At the end of a successful run, a **summary** groups those messages by kind (wit
 
 ```text
 diagnostics: 1690 total (22 kinds)
-See docs/Diagnostics.md for descriptions and recommendations.
+See https://github.com/Tutez64/ax4/wiki/Diagnostics for descriptions and recommendations.
   595	Inferred local var type <name> as <Type> (was ASAny)
   283	IMPORTANT: Untyped method call. This can cause possible slowdowns!
   ...
@@ -68,12 +68,6 @@ These are judgment labels for triage, not strict severity levels. The same warni
 ---
 
 ### Typing
-
-#### `Missing type coercion: expected=<Type>, actual=<Type>`
-
-- **Meaning:** Expected/actual types still disagree after filters.
-- **Category:** Typing (possible Gap).
-- **Recommendation:** Inspect the site; may need an ax4 fix or an explicit cast in AS3/Haxe.
 
 #### `Dynamic array access?` / `Untyped array access`
 
